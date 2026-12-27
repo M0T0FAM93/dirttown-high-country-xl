@@ -4,9 +4,9 @@ Seven years after the flood, the county is paying $1,000 for the first run to th
 
 ## Multiplayer test
 
-1. Close Dirt Town. Get [Dirt Town Mod Launcher 1.7.0 or newer](https://github.com/M0T0FAM93/dirttown-mod-launcher/releases/latest/download/DirtTownModLauncher.exe).
+1. Close Dirt Town. Get [Dirt Town Mod Launcher 1.7.1 or newer](https://github.com/M0T0FAM93/dirttown-mod-launcher/releases/latest/download/DirtTownModLauncher.exe).
 2. In Settings, turn on **Show beta mods and maps** and save. Install **Last Chance High Country XL** from the library on both PCs.
-3. Check the same XL version is installed and match any extra mods. The map itself uses stock equipment. The custom pump and culverts still need testing on this grid.
+3. Check the same XL version is installed and match any extra mods. The map itself uses stock equipment. For the pipe test, use Pipes & Bridge Decks 3.0.2 with 1.8 × 3 m sections. Leave the DP6 off on XL.
 4. In Dirt Town, pick **Last Chance High Country XL** under Your Sites. Have one player choose Host or Host New for a fresh game. The other player joins through Steam.
 
 ## What's out there
