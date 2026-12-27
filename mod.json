@@ -7,7 +7,7 @@
   "version": "0.1.0",
   "beta": true,
   "workshop": "",
-  "warning": "Multiplayer beta. Install the same version on both PCs. The host should start a fresh XL site. The custom pump and culverts are untested on this map’s half-metre grid.",
+  "warning": "Match versions on both PCs. Host a fresh XL site. Use Pipes & Bridge Decks 3.0.2 or newer for the 1.8 × 3 m flow test. Leave the DP6 off on XL.",
   "sha256": "5dcbd50ddb0a6fd16275582aaf3d74bcc1fed7e1abc80489ce5ceabfbf4185b4",
   "repository": "dirttown-high-country-xl"
 }
